@@ -1,5 +1,5 @@
 // 우당탕 썰매단 (vite.config.ts homeScreenApp이 만든 파일)
-const CACHE = 'sled-945a5187549f';
+const CACHE = 'sled-f5a145c67969';
 const KEEP = ["./index.html","./icons/favicon-32.png","./icons/favicon-48.png","./icons/apple-touch-icon-180.png","./icons/icon-192.png","./icons/icon-512.png","./icons/icon-maskable-512.png","./manifest.webmanifest"];
 const PAGE = './index.html';
 self.addEventListener('install', (e) => {
